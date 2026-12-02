@@ -1,0 +1,8 @@
+[
+  {"question":"Which reviews say an item arrived late?","relevant_ids":["24","69","206","226"],"threshold":0.35},
+  {"question":"Which reviews describe poor product quality?","relevant_ids":["2","177","327","330"],"threshold":0.35},
+  {"question":"Which reviews say products use cheap materials?","relevant_ids":["11","14","17","25"],"threshold":0.35},
+  {"question":"Which reviews report unresponsive customer service?","relevant_ids":["99","233","248","276"],"threshold":0.35},
+  {"question":"Which reviews report missing parts?","relevant_ids":["32","67","83","102"],"threshold":0.35},
+  {"question":"Which reviews say delivery took a few days?","relevant_ids":["0","37","91","117"],"threshold":0.35}
+]

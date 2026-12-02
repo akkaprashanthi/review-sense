@@ -1,0 +1,32 @@
+# Python environments
+.venv/
+.venv312/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Test and editor artifacts
+.pytest_cache/
+.vscode/
+.DS_Store
+
+# Generated runtime files and model caches
+vector_store/*.faiss
+vector_store/*.parquet
+vector_store/index_info.json
+.cache/
+.huggingface/
+*.db
+*.sqlite
+*.sqlite3
+*.safetensors
+*.bin
+
+# Logs and screenshots during local development
+*.log
+screenshots/*.tmp
