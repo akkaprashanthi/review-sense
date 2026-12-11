@@ -145,18 +145,7 @@ No API key is required for retrieval, supporting evidence, sentiment, analytics,
 - Generation quality depends on the configured external model.
 - No API key or external generation was verified in this environment.
 
-## Screenshots
 
-Place actual application captures in `screenshots/` for:
-
-- Dashboard overview
-- Sentiment and rating comparison
-- Complaint-theme analytics
-- Review Explorer filters
-- RAG answer and supporting evidence
-- Retrieval Evaluation page
-
-Screenshots are not committed until they are actually captured from the running application.
 
 ## AI usage disclosure
 
